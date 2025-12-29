@@ -11,7 +11,11 @@ import SwiftUI
 struct SunnyWakeWatch_Watch_AppApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            WaterTrackerView()
         }
     }
+}
+
+#Preview {
+    WaterTrackerView()
 }
